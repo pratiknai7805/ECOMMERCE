@@ -1,0 +1,8 @@
+# Virtual environment
+myvenv/
+
+# Environment variables (database password, secret key)
+.env
+
+# Python cache files
+__pycache__/
